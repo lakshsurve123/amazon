@@ -1,0 +1,352 @@
+*{ 
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.body { 
+  background: #e3e6e6;  
+}
+
+.navbar {
+  display: flex; 
+  align-items: center; 
+  background: #0f1111; 
+  color: white;
+  height: 70px; 
+  padding: 0 15px; 
+  gap: 20px;
+  justify-content: center;
+}
+
+.nav-logo img { 
+    height: 60px;
+    width: 130px;
+    object-fit: contain; 
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+.nav-logo img:hover{
+    border: 1px solid white;     
+    padding-top: 5px;
+    border-radius: 3px;
+}
+
+.nav-address { 
+    padding: 0 15px;
+    cursor: pointer; 
+}
+.nav-address:hover{
+    border: 1px solid white;
+    border-radius: 3px;     
+}
+.nav-address .small { 
+    font-size: 12px; 
+    color: #ccc; 
+}
+.nav-search { 
+    flex: 1; 
+    display: flex; 
+    margin: 0 10px;
+    max-width: 800px;
+}
+.search-select { 
+    padding: 8px; 
+    border: none; 
+    font-size: 14px;
+}
+.search-input { 
+    flex: 1; 
+    padding: 8px; 
+    border: none; 
+    outline: none; 
+}
+.search-btn { 
+    background: #febd69; 
+    border: none; 
+    padding: 0 15px; 
+    cursor: pointer; 
+}
+.nav-account, .nav-orders, .nav-cart { 
+    cursor: pointer;
+    align-items: center;
+    padding: 0 10px;
+}
+.nav-account:hover, .nav-orders:hover, .nav-cart:hover {
+    border: 1px solid white;
+    border-radius: 3px;
+}
+.bold { 
+    font-weight: bold; 
+    font-size: 14px; 
+}
+
+/* Sub Navbar */
+.sub-navbar { 
+    background: #2c3a4a; 
+    padding: 8px 20px; 
+}
+.sub-navbar ul { 
+    display: flex; 
+    list-style: none; 
+    gap: 20px; 
+    color: white; 
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+.sub-navbar li { 
+    color: white;
+    cursor: pointer;
+    transition: 0.2s ease, border 0.2s ease; 
+}
+.sub-navbar li:hover {
+  background: #37475a;
+  border: 1px solid white;
+}
+/* Footer */
+.footer1 { 
+    background: #37475a; 
+    color: white; 
+    height: 50px;
+    text-align: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 15px 0;
+}
+.footer1:hover{
+    text-decoration: underline;
+    border: 2px solid transparent;
+}
+.footer2 {
+  background: #232f3e; 
+  color: #ddd;
+  display: flex;
+  justify-content: space-evenly; 
+  gap: 20px;
+  padding: 40px 20px;
+  flex-wrap: wrap; 
+}
+
+.footer2 > div {
+  flex: 1;
+  min-width: 200px;
+  padding: 15px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+
+.footer2 > div:hover {
+  border: 1px solid #febd69; 
+  background: #2c3a4a;     
+  transform: translateY(-4px); 
+}
+
+
+.footer2 h3 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+
+.footer2 ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer2 li {
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.footer2 li:hover {
+  color: #febd69; 
+  text-decoration: underline;
+}
+.footer3 {
+  background: #232f3e; 
+  color: #ddd;
+  padding: 30px 50px;
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-evenly;
+  text-align: left;
+  margin-bottom: 20px;
+  background-color: #232f3e;
+}
+
+.footer3 .box {
+  width: 20%;   
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+.footer3 .box h3 {
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.footer3 .box p {
+  font-size: 12px;
+  margin: 2px 0;
+  color: #ccc;
+}
+
+/* Hover Effect */
+.footer3 .box:hover {
+  border: 2px solid #fff;
+  border-radius: 5px;
+  background: transparent;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+.footer4 {
+  background: #0f1111;  
+  color: #ddd;
+  font-size: 12px;
+  text-align: center;
+  padding: 15px 10px;
+}
+
+.footer4 p {
+  margin: 5px 10px;
+  display: inline-block;  
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footer4 p:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+/*body*/
+.bg-img {
+  position: absolute;    
+  top: 0;                             
+  left: 0;
+  width: 1659px;;
+  height: 600px;           
+  object-fit: cover;
+  z-index: 0;
+  top: 110px;
+  
+}
+.boxes-row {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 1300px;
+  padding: 50px 20px;
+  z-index: 1;
+  height: 600px;
+}
+
+/* Cards */
+.box1 {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 350px;
+  position: relative;
+  z-index: 1;
+  top: 180px;
+  left: 0;
+}
+
+.box1 > p {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* Grid inside each card */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  text-align: center;
+}
+
+.grid-container div {
+  background: #f9f9f9;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.grid-container img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.grid-container p {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #333;
+}
+.deal-banner {
+  background: #232f3e; /* dark background */
+  padding: 30px 20px;
+  margin: 20px auto;
+  max-width: 95%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 20px;
+  border-radius: 8px;
+}
+
+.deal-banner .item {
+  flex: 1;
+  max-width: 150px; /* control size */
+  text-align: center;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.deal-banner img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #fff;
+  padding: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.deal-banner img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.6);
+  filter: brightness(1.1);
+}
+.bg222 {
+  width: 1659px;              /* fixed width */
+  height: 500px;              /* decent height (you can adjust) */
+  margin: 20px auto;          /* centers it horizontally */
+  position: relative;
+  overflow: hidden;           /* crops any overflow */
+  border-radius: 8px;         /* optional, rounded corners */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* subtle shadow */
+}
+
+.bg222 img {
+  width: 100%;                /* fill container */
+  height: 100%;               /* fit container height */
+  object-fit: cover;          /* keeps image proportional & covers area */
+  display: block;
+}
