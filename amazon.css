@@ -4,8 +4,9 @@
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
-.body { 
-  background: #e3e6e6;  
+body { 
+  background: #e3e6e6;
+  overflow-x: hidden;
 }
 
 .navbar {
@@ -83,7 +84,6 @@
     font-size: 14px; 
 }
 
-/* Sub Navbar */
 .sub-navbar { 
     background: #2c3a4a; 
     padding: 8px 20px; 
@@ -108,7 +108,9 @@
   background: #37475a;
   border: 1px solid white;
 }
-/* Footer */
+footer {
+    height: auto;
+}
 .footer1 { 
     background: #37475a; 
     color: white; 
@@ -117,6 +119,8 @@
     justify-content: center;
     cursor: pointer;
     padding: 15px 0;
+    position: relative;
+    top: -450px;
 }
 .footer1:hover{
     text-decoration: underline;
@@ -126,10 +130,13 @@
   background: #232f3e; 
   color: #ddd;
   display: flex;
-  justify-content: space-evenly; 
+   
   gap: 20px;
   padding: 40px 20px;
-  flex-wrap: wrap; 
+  flex-wrap: wrap;
+  position: relative;
+  top: -450px;
+  justify-content: center; 
 }
 
 .footer2 > div {
@@ -174,6 +181,8 @@
   background: #232f3e; 
   color: #ddd;
   padding: 30px 50px;
+  position: relative;
+  top: -430px;
 }
 
 .footer-row {
@@ -182,12 +191,14 @@
   text-align: left;
   margin-bottom: 20px;
   background-color: #232f3e;
+  
 }
 
 .footer3 .box {
   width: 20%;   
   padding: 10px;
   transition: all 0.3s ease;
+
 }
 
 .footer3 .box h3 {
@@ -202,7 +213,7 @@
   color: #ccc;
 }
 
-/* Hover Effect */
+
 .footer3 .box:hover {
   border: 2px solid #fff;
   border-radius: 5px;
@@ -211,11 +222,14 @@
   cursor: pointer;
 }
 .footer4 {
-  background: #0f1111;  
+  background: #0f1111;
+  height: 600px;  
   color: #ddd;
   font-size: 12px;
   text-align: center;
   padding: 15px 10px;
+  position: relative;
+  top: -410px;
 }
 
 .footer4 p {
@@ -231,29 +245,27 @@
 }
 /*body*/
 .bg-img {
-  position: absolute;    
-  top: 0;                             
-  left: 0;
-  width: 1659px;;
-  height: 600px;           
+  width: 100%;
+  height: 650px;
   object-fit: cover;
-  z-index: 0;
-  top: 110px;
-  
-}
-.boxes-row {
+  display: block;
   position: relative;
-  display: flex;
-  gap: 20px;
-  justify-content: center;
-  margin: 0 auto;
-  max-width: 1300px;
-  padding: 50px 20px;
+  top: 50px;
   z-index: 1;
-  height: 600px;
 }
 
-/* Cards */
+.boxes-grid {
+  max-width: 1200px;
+  margin: -200px auto -200px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  position: relative;
+  top : -150px;
+  z-index: 1;
+}
+
 .box1 {
   background: #fff;
   padding: 20px;
@@ -261,9 +273,15 @@
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
   width: 350px;
   position: relative;
+  margin -150px auto;
   z-index: 1;
-  top: 180px;
   left: 0;
+  top: 50px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.box1:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.3);
 }
 
 .box1 > p {
@@ -273,7 +291,6 @@
   text-align: left;
 }
 
-/* Grid inside each card */
 .grid-container {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -300,20 +317,22 @@
   color: #333;
 }
 .deal-banner {
-  background: #232f3e; /* dark background */
+  background: #232f3e; 
   padding: 30px 20px;
-  margin: 20px auto;
-  max-width: 95%;
+  margin: 30px auto;
+  max-width: 100%;
   display: flex;
   justify-content: space-evenly;
   align-items: center;
   gap: 20px;
   border-radius: 8px;
+  position: relative;
+  top: -490px;
 }
 
 .deal-banner .item {
   flex: 1;
-  max-width: 150px; /* control size */
+  max-width: 100%; 
   text-align: center;
   transition: transform 0.3s ease, filter 0.3s ease;
 }
@@ -335,18 +354,19 @@
   filter: brightness(1.1);
 }
 .bg222 {
-  width: 1659px;              /* fixed width */
-  height: 500px;              /* decent height (you can adjust) */
-  margin: 20px auto;          /* centers it horizontally */
+  width: 100%;
+  height: 650px;
+  margin: 50px auto 0;       
   position: relative;
-  overflow: hidden;           /* crops any overflow */
-  border-radius: 8px;         /* optional, rounded corners */
-  box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* subtle shadow */
+  top: -520px;        
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  z-index: 0;
 }
 
 .bg222 img {
-  width: 100%;                /* fill container */
-  height: 100%;               /* fit container height */
-  object-fit: cover;          /* keeps image proportional & covers area */
-  display: block;
+  width: 100%;                
+  height: 100%;               
+  object-fit: cover;          
 }
